@@ -1,5 +1,9 @@
 # ACVE — Agentic Configuration Vulnerability Enumeration
 
+> [!IMPORTANT]
+> **Superseded by `hummbl-io/chitin` (internal repo — fleet members only).**
+> Ongoing ACVE development, consolidated schemas, tools, and fleet vulnerability records have moved to `hummbl-io/chitin` (internal repo — fleet members only) under the `chitin` package namespace. This public repository is retained as a historical reference snapshot while open issues are triaged.
+
 A CVE-style registry format for **resolved AI agent configurations** — not
 just components, but the composed unit: harness + model + goal + tools +
 permissions + policy.
@@ -17,8 +21,9 @@ Zero dependencies. Python 3.11+ stdlib only. Everything here runs offline.
 The additive [observation profile](OBSERVATION.md) binds evaluations to explicit
 evidence, session identity, configuration epoch and freshness. Missing evidence
 is `unknown`, not an unaffected verdict. It leaves native formats unchanged.
-Both this personal repository and `hummbl-io/hummbl-acve` remain active; shared
-schema/corpus checks keep their independent implementations aligned.
+This public repository and `hummbl-io/hummbl-acve` preserve the standalone
+reference implementations; active consolidated development lives in
+`hummbl-io/chitin` (internal repo — fleet members only).
 
 ```sh
 python -m acve observation-check observation.json query.json --at 2026-01-01T12:30:00Z
