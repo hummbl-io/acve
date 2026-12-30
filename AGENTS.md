@@ -33,6 +33,6 @@ python -m unittest discover -s tests -v
   `agent-lock/X.Y.Z` / `avr/X.Y.Z` const, never edit in place
 - `records/` holds one file per ACVE id; `feed.jsonl` is a build artifact
 - Commit format: Conventional Commits (`feat:`, `fix:`, `chore:`, ...)
-- Apache-2.0 license
+- MIT OR Apache-2.0 license
 - Never commit secrets, internal hostnames, or private infrastructure
   details — this repo is intended to be publishable

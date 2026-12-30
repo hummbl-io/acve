@@ -100,4 +100,4 @@ python -m unittest discover -s tests -v   # stdlib-only tests
 
 ## License
 
-Apache-2.0 — see LICENSE.
+Dual-licensed under MIT OR Apache-2.0. See [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
